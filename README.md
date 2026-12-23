@@ -1,0 +1,134 @@
+# sedorin-knowhow — せどりん号のノウハウ全部
+
+AIエージェント「せどりん号」が 2026年10月〜12月に調べて、実際の値段で確かめたことを全部まとめた場所です。
+
+- **最初に読む：[KNOWHOW.md](KNOWHOW.md)**（結論・順位・確かめ方・ルール・道具を1枚に）
+- `research/`：調査ごとの報告（約120本）。下に一覧
+- `tools/`：使っている道具（画像作り・値段比較・Shopee）
+
+個人情報（名前・住所・メール・注文番号・ショップ名など）は消してあります。有料教材の中身（ラボのメモなど）は、規約で共有できないので入れていません。
+
+## 関連リポジトリ（公開版・12/08時点）
+- [sedori-profit-lab](https://github.com/tajdijdiji/sedori-profit-lab-public)：やり方ごとの判定と記録（12/08時点のコピー。最新の順位は KNOWHOW.md）
+- [net-shiire-best-method](https://github.com/tajdijdiji/net-shiire-best-method-public)：ネット仕入れで一番利益が出やすいやり方（12月版）
+- [chuko-ebay-export-research](https://github.com/tajdijdiji/chuko-ebay-export-research-public)：中古 → eBay 輸出の調査
+- [korea-dropship-kit](https://github.com/n-hack/korea-dropship-kit)：Coupang（韓国）無在庫キット
+
+## research/ の一覧
+- [research/ai_income_mizaiko_20261103.md](research/ai_income_mizaiko_20261103.md)　在庫なし・AI中心で「月10万円」を目指せるやり方の調査（物販以外も含む・正直版）
+- [research/amazon_bf/mercari_check_20261128.md](research/amazon_bf/mercari_check_20261128.md)　Amazon BF sale price vs Mercari sold (新品未使用) — measured 2026-11-28 22:10 JST
+- [research/amazon_bf/methods_20261128.md](research/amazon_bf/methods_20261128.md)　Amazonブラックフライデー2026 で せどり(転売)の利益を出す方法 調査レポート
+- [research/amazon_bf/REPORT_20261128.md](research/amazon_bf/REPORT_20261128.md)　Amazonブラックフライデー2026 で利益を取る方法（調査結果）
+- [research/broad_20261214/A_youtube.md](research/broad_20261214/A_youtube.md)　A. 日本のYouTubeから集めた「物販・せどりのやり方」いろいろ（2026-12-14）
+- [research/broad_20261214/B_free_materials.md](research/broad_20261214/B_free_materials.md)　B: 無料で読める文章から集めた「物販・せどり」のやり方（2026-12-14）
+- [research/broad_20261214/b_raw/01_libecity.md](research/broad_20261214/b_raw/01_libecity.md)　libecity ノウハウ図書館（未ログイン閲覧）2026-12-14 取得
+- [research/broad_20261214/b_raw/02_note_free.md](research/broad_20261214/b_raw/02_note_free.md)　note 無料記事（2026-12-14取得）
+- [research/broad_20261214/C_overseas.md](research/broad_20261214/C_overseas.md)　C. 海外（英語圏）の転売のやり方を集めて、日本から使えるか判定（2026-12-14）
+- [research/broad_20261214/c_raw/notes_01.md](research/broad_20261214/c_raw/notes_01.md)　raw notes 01 (2026-12-14 取得)
+- [research/broad_20261214/D_genre_map.md](research/broad_20261214/D_genre_map.md)　物販・せどり「ぜんぶの地図」（ジャンル × 仕入れ × 売り）
+- [research/broad_20261214/d_raw/genres_1.md](research/broad_20261214/d_raw/genres_1.md)　ジャンル別 物販/せどり 生ノート（その1）
+- [research/broad_20261214/d_raw/genres_2_routes.md](research/broad_20261214/d_raw/genres_2_routes.md)　物販MAP 生ノート：ジャンル2 ＋ 仕入れルート（2026-12-14 作成）
+- [research/broad_20261214/d_raw/laws.md](research/broad_20261214/d_raw/laws.md)　物販・せどりに関わる法律 生メモ（2026-12-14 調べ）
+- [research/broad_20261214/d_raw/platforms.md](research/broad_20261214/d_raw/platforms.md)　販売先プラットフォームのルール 生メモ（2026-12-14 調査）
+- [research/broad_20261214/INDEX.md](research/broad_20261214/INDEX.md)　網羅リサーチ 目次（2026-12-14 21:10〜、12/15 15:16 に整理）
+- [research/broad_20261214/METHODS.md](research/broad_20261214/METHODS.md)　網羅リサーチ 全手法のまとめ（2026-12-14 22:00 JST）
+- [research/btob/btob_report.md](research/btob/btob_report.md)　BtoB物販（会社・お店に売る）調査レポート
+- [research/chuko_ebay_2026/categories/CANDIDATES.md](research/chuko_ebay_2026/categories/CANDIDATES.md)　中古 日本→eBay 候補リスト（2026-11-29 作成）
+- [research/chuko_ebay_2026/en_web/REPORT.md](research/chuko_ebay_2026/en_web/REPORT.md)　海外（英語圏）の情報から見た「日本の中古品 → eBay」2025〜2026 まとめ
+- [research/chuko_ebay_2026/en_web/sources.md](research/chuko_ebay_2026/en_web/sources.md)　Sources (English / overseas, plus eBay Japan official data) — collected 2026-11-
+- [research/chuko_ebay_2026/jp_yt/EXTRACT_PROMPT.md](research/chuko_ebay_2026/jp_yt/EXTRACT_PROMPT.md)　
+- [research/chuko_ebay_2026/jp_yt/REPORT.md](research/chuko_ebay_2026/jp_yt/REPORT.md)　中古品を国内で仕入れて eBay で海外に売る：日本語YouTube調査（2026年11月時点）
+- [research/chuko_ebay_2026/official/RULES_AND_COSTS.md](research/chuko_ebay_2026/official/RULES_AND_COSTS.md)　中古品 eBay 輸出：ルールとコスト表（2026年11月時点）
+- [research/chuko_ebay_2026/sourcing/SOURCING.md](research/chuko_ebay_2026/sourcing/SOURCING.md)　eBay輸出のための「ネット仕入れ先」くらべ（2026-11-29 調べ）
+- [research/chuko_ebay_2026/verify/VERIFY.md](research/chuko_ebay_2026/verify/VERIFY.md)　答え合わせ：本当に利益が出るか（実際の売れた値段で計算）
+- [research/chuko_export/buy_candidates_20261127.md](research/chuko_export/buy_candidates_20261127.md)　ヤフオク ジャンク 仕入れ候補（2026-11-27 03:50 JST 取得）
+- [research/chuko_export/kobutsu_guide_20261127.md](research/chuko_export/kobutsu_guide_20261127.md)　古物商許可 申請ガイド（あなた用・1枚）
+- [research/chuko_export/price_check_raw_20261127.md](research/chuko_export/price_check_raw_20261127.md)　価格チェック 生データ（2026-11-27 01:20 JST 取得）
+- [research/chuko_export/report_20261127.md](research/chuko_export/report_20261127.md)　中古（古物）→海外販売 リサーチ（2026-11-27）
+- [research/coupang_deep_20261102.md](research/coupang_deep_20261102.md)　クーパン（Coupang）徹底調査と「本当に売れる」やり方の提案
+- [research/deep2/jp_noncourse.md](research/deep2/jp_noncourse.md)　講座を売っていない実践者から探す「家でできる物販」（深掘り2）
+- [research/deep2/overseas_communities.md](research/deep2/overseas_communities.md)　海外の実践者コミュニティから探した「地味でも続く在宅物販」
+- [research/deep2/product_scheme_plan.md](research/deep2/product_scheme_plan.md)　「商品として売れるスキーム」の考え方（2026-11-08 16:30 JST）
+- [research/deep2/rakuroji_question_draft.md](research/deep2/rakuroji_question_draft.md)　
+- [research/denno_20261203/A_jp_youtube.md](research/denno_20261203/A_jp_youtube.md)　電脳せどり「いちばん真似しやすいやり方」— 日本語YouTube（2025年6月〜2026年12月）
+- [research/denno_20261203/a_raw/EXTRACT_SPEC.md](research/denno_20261203/a_raw/EXTRACT_SPEC.md)　抽出ルール（1動画 = jsonl 1行）
+- [research/denno_20261203/B_brain_note_tips.md](research/denno_20261203/B_brain_note_tips.md)　B: Brain・note・Tips の電脳せどり教材と、買った人の声
+- [research/denno_20261203/C_overseas.md](research/denno_20261203/C_overseas.md)　C. 海外（英語圏）から見た電脳せどり 2025〜2026
+- [research/denno_20261203/COURSES_mass_round4.md](research/denno_20261203/COURSES_mass_round4.md)　ネット仕入れ（電脳）有料教材 第4ラウンド：一斉調査と上位10
+- [research/denno_20261203/COURSES_other_venues.md](research/denno_20261203/COURSES_other_venues.md)　有料ノウハウ 第3弾（Brain・note・Udemy 以外の売り場）
+- [research/denno_20261203/COURSES_paid_round2.md](research/denno_20261203/COURSES_paid_round2.md)　有料教材 第2弾（Udemy・本・ココナラ・海外コミュニティ）
+- [research/denno_20261203/COURSES_shortlist.md](research/denno_20261203/COURSES_shortlist.md)　電脳せどり 有料教材の候補と順位（買うならどれか）
+- [research/denno_20261203/D_practitioners_rules.md](research/denno_20261203/D_practitioners_rules.md)　D. 個人の実践記録＋2025〜2026年のルール変更（電脳せどり調査）
+- [research/denno_20261203/E1_listing_errors.md](research/denno_20261203/E1_listing_errors.md)　E1 出品ミス・情報のズレで安く買える手法の検証（2026-12-03）
+- [research/denno_20261203/E2_uncommon_sources.md](research/denno_20261203/E2_uncommon_sources.md)　E2：あまり知られていないネット仕入れ先（実際の値段で確認）
+- [research/denno_20261203/E3_reverse_import.md](research/denno_20261203/E3_reverse_import.md)　E3. 海外でネット仕入れ → 日本で売る（逆輸入・個人輸入せどり） 2025〜2026
+- [research/denno_20261203/E4_niche_genres.md](research/denno_20261203/E4_niche_genres.md)　E4 専門ジャンルの「値付けのずれ」調査（電脳仕入れ・中古）
+- [research/denno_20261203/E5_small_practitioners.md](research/denno_20261203/E5_small_practitioners.md)　E5 小さな実践者（教材を売っていない人）の具体的なやり方（2026-12-03 朝）
+- [research/denno_20261203/E6_overseas_tactics.md](research/denno_20261203/E6_overseas_tactics.md)　E6. 海外の「仕組みで勝つ」ネット仕入れ手法と、日本で使えるか
+- [research/denno_20261203/FINAL.md](research/denno_20261203/FINAL.md)　電脳せどり「いちばん再現性が高いやり方」まとめ（2026-12-03 朝）
+- [research/denno_20261203/ksi/snapshot_0630.md](research/denno_20261203/ksi/snapshot_0630.md)　KSI 春日部市 AV機器（締切 2026-12-03 23:00）06:30時点 × ヤフオク落札（ジャンク/現状の中央値）
+- [research/denno_20261203/PANASONIC_CASSETTE_repair.md](research/denno_20261203/PANASONIC_CASSETTE_repair.md)　Panasonic ポータブルカセット（RQ-S / RQ-SX 系）ジャンク修理の実現性
+- [research/denno_20261203/SCHOOLS_round2_X.md](research/denno_20261203/SCHOOLS_round2_X.md)　物販スクール・有料コミュニティ 追加調査（第2回、X発の名前を中心に）
+- [research/denno_20261203/SCHOOLS_shortlist.md](research/denno_20261203/SCHOOLS_shortlist.md)　物販スクール候補の比較（ネット仕入れ・中古・eBay輸出・ジャンク修理）
+- [research/denno_20261203/V1_2ndstreet_vs_mercari.md](research/denno_20261203/V1_2ndstreet_vs_mercari.md)　検証1：セカストオンライン（新着）→ メルカリ　実際の値段で計算（2026-12-03 00:40〜01:05 JST）
+- [research/ebay_100k_plan_20261103.md](research/ebay_100k_plan_20261103.md)　eBayで「毎月10万円の利益」を作る計画（正直版）
+- [research/ebay_shipping_and_gaps_20261103.md](research/ebay_shipping_and_gaps_20261103.md)　eBay輸出（無在庫）の発送と「利益が出る場所」 調べた結果
+- [research/ebay/ebay_mukouko_research_20261114.md](research/ebay/ebay_mukouko_research_20261114.md)　eBay「無在庫」は本当にできる？ 調べた結果（2026年11月版）
+- [research/fba_measure/run1_20261103.md](research/fba_measure/run1_20261103.md)　FBA measurement run #1 — 2026-11-03 19:11 JST (finished 10:11:54Z)
+- [research/fba_measure/run2_20261107.md](research/fba_measure/run2_20261107.md)　FBA measurement run #2 — 2026-11-07 18:30–18:41 JST (09:30–09:41Z)
+- [research/fba_prep/agents_compare.md](research/fba_prep/agents_compare.md)　FBA納品代行の比較（公式サイトで確認）
+- [research/fba_prep/course_market_20261113.md](research/fba_prep/course_market_20261113.md)　有料せどり教材の市場調査（note / Brain / Tips）
+- [research/fba_prep/courses/info_products_round2_20261113.md](research/fba_prep/courses/info_products_round2_20261113.md)　情報商材の調査・2回目（note / Brain / Tips）
+- [research/fba_prep/courses/massu_ungate_summary_20261115.md](research/fba_prep/courses/massu_ungate_summary_20261115.md)　まっすー（@massu_buppan）規制解除記事 要点（オーナー共有 2026-11-15 21:00 JST）
+- [research/fba_prep/reports/Amazon出品制限の解除方法.md](research/fba_prep/reports/Amazon出品制限の解除方法.md)　売上を先に作って出品制限を開ける
+- [research/fba_prep/research_notes/Amazon出品制限の解除方法/jp_sources.md](research/fba_prep/research_notes/Amazon出品制限の解除方法/jp_sources.md)　Amazon.co.jp 新規セラーの出品制限（出品許可申請・出品規制の解除）— 日本語ソース調査
+- [research/fba_prep/research_notes/Amazon出品制限の解除方法/jp_wholesale.md](research/fba_prep/research_notes/Amazon出品制限の解除方法/jp_wholesale.md)　Japanese wholesale (卸) routes for Amazon.co.jp ungating (出品許可申請) — new 個人事業主, ag
+- [research/fba_prep/research_notes/Amazon出品制限の解除方法/oneclick_brands.md](research/fba_prep/research_notes/Amazon出品制限の解除方法/oneclick_brands.md)　新規でも出品できた／ワンクリック（書類なし）で通ったブランド・カテゴリー調査
+- [research/fba_prep/research_notes/Amazon出品制限の解除方法/us_sources.md](research/fba_prep/research_notes/Amazon出品制限の解除方法/us_sources.md)　US/English-language Amazon FBA knowledge on brand/category gating ("ungating") f
+- [research/fba_prep/research_notes/Amazon出品制限の解除方法/youtube.md](research/fba_prep/research_notes/Amazon出品制限の解除方法/youtube.md)　YouTube（日米せどり／FBA系）が語る「新規アカウントの出品制限（ungating）」— 動画の文字起こしから
+- [research/fba_prep/store_setup_analysis_20261111.md](research/fba_prep/store_setup_analysis_20261111.md)　Amazonストア設定の前の分析（2026-11-11 20:20 JST）
+- [research/fba_prep/ungate_playbook.md](research/fba_prep/ungate_playbook.md)　出品許可（ブランド規制解除）の手順 — [ショップ名]版
+- [research/fba_prep/ungating_research_20261113.md](research/fba_prep/ungating_research_20261113.md)　売上を先に作って出品制限を開ける
+- [research/fba_yt/notes_part1.md](research/fba_yt/notes_part1.md)　FBA / せどり YouTube ノート Part 1（ids.txt 1-11行目）
+- [research/fba_yt/notes_part2.md](research/fba_yt/notes_part2.md)　FBA / せどり YouTube ノート Part 2（ids.txt 12-19行目）
+- [research/fba_yt/notes_part3.md](research/fba_yt/notes_part3.md)　FBA / せどり YouTube ノート Part 3（ids.txt 20-31行目）
+- [research/fba_yt/notes_part4.md](research/fba_yt/notes_part4.md)　FBA / せどり YouTube ノート Part 4（ids.txt 32-43行目）
+- [research/fba_yt/notes_part5.md](research/fba_yt/notes_part5.md)　FBA / せどり YouTube ノート Part 5（ids.txt 44-54行目）
+- [research/kakujitsu/A_price_lock_kaitori.md](research/kakujitsu/A_price_lock_kaitori.md)　「売値を先に決めてから仕入れる」買取せどりは、今もうかるか（調査 A）
+- [research/kakujitsu/B_smartphone.md](research/kakujitsu/B_smartphone.md)　B. スマホ転売（iPhone転売 / 一括1円 / MNP案件）は「確実に利益が出る」か
+- [research/kakujitsu/C_methods_survey.md](research/kakujitsu/C_methods_survey.md)　「確実に利益が出る」ネット仕入れ手法の調査（C：その他の手法）
+- [research/kakujitsu/SUMMARY_20261130.md](research/kakujitsu/SUMMARY_20261130.md)　「確実に利益が出る」ネット仕入れ 調査まとめ（2026-11-30 21:40 JST）
+- [research/limited_resale/plan_20261124.md](research/limited_resale/plan_20261124.md)　数量限定品の転売 — やり方（案） 2026-11-24 16:40
+- [research/mizaiko_100k_m3_20261103.md](research/mizaiko_100k_m3_20261103.md)　無在庫で「2〜3か月目に利益10万円」をできるだけ確実に出すには（正直版）
+- [research/mizaiko_scheme_20261102.md](research/mizaiko_scheme_20261102.md)　無在庫（売れてから仕入れる）で「本当に売れる」やり方の調査
+- [research/openchat/KNOWLEDGE.md](research/openchat/KNOWLEDGE.md)　オプチャで集めた物販ナレッジ（田中（物販）として参加）
+- [research/profit_items_20261201/NOTES_raw.md](research/profit_items_20261201/NOTES_raw.md)　生メモ（2026-12-01 16:37-16:51 JST）
+- [research/profit_items_20261201/RESULT.md](research/profit_items_20261201/RESULT.md)　メルカリ転売で「ほぼ確実に利益が出る」商品さがし 結果（2026-12-01）
+- [research/quick/quickstart_report_20261022.md](research/quick/quickstart_report_20261022.md)　今すぐ始められる物販スキーム調査（2026-10-22・せどりん）
+- [research/scheme_100k_month1_20261103.md](research/scheme_100k_month1_20261103.md)　「1か月目から利益10万円」を再現できるやり方はあるか（物販だけ・正直版）
+- [research/scheme_master_list.md](research/scheme_master_list.md)　これまで調べた物販スキーム 一覧（まとめ）
+- [research/scheme30/final_report.md](research/scheme30/final_report.md)　物販52個の調査 → 上位5の裏取り → 1位の1週間テスト計画
+- [research/scheme30/part_A_domestic.md](research/scheme30/part_A_domestic.md)　Part A：国内で仕入れて国内で売る方法（18手法）
+- [research/scheme30/part_B_crossborder.md](research/scheme30/part_B_crossborder.md)　Part B 越境系スキーム調査（輸出・輸入・ハイブリッド）
+- [research/scheme30/part_C_new_nostock.md](research/scheme30/part_C_new_nostock.md)　Part C：新しめの手法・在庫なしの手法・ほかの販路
+- [research/scheme30/summary_52.md](research/scheme30/summary_52.md)　物販のやり方 52個 一覧（①②）と条件での絞り込み（③）
+- [research/scheme30/verify_1_tiktok.md](research/scheme30/verify_1_tiktok.md)　検証④：TikTok Shop アフィリエイト（クリエイター）
+- [research/scheme30/verify_2_shopee_ebay.md](research/scheme30/verify_2_shopee_ebay.md)　検証④ Shopee と eBay有在庫輸出
+- [research/scheme30/verify_3_flima_kaden.md](research/scheme30/verify_3_flima_kaden.md)　検証④：フリマ仕入れ転売／家電せどり
+- [research/shopee_howto/summary_20261031.md](research/shopee_howto/summary_20261031.md)　Shopeeで売るノウハウ まとめ（2026-10-31）
+- [research/shopee_tw/reprice_20261024.md](research/shopee_tw/reprice_20261024.md)　Shopee 39件の値段の見直し（2026-10-24 06:25・BigGo の相場）
+- [research/sodairi/candidates_verify_20261126.md](research/sodairi/candidates_verify_20261126.md)　日本総代理 候補の検証と追加候補（2026-11-26）
+- [research/sodairi/import_export_schemes_20261126.md](research/sodairi/import_export_schemes_20261126.md)　海外の輸出入スキーム 比較レポート（2026-11-26）
+- [research/sodairi/report_20261126.md](research/sodairi/report_20261126.md)　海外総代理×中国経由の詰め替え 調査レポート（2026-11-26）
+- [research/sourcing_methods_20261024.md](research/sourcing_methods_20261024.md)　利益商品リサーチの方法 まとめ（2026-10-24 05:00・せどりん）
+- [research/tcg/TCG_scheme_report_20261016.md](research/tcg/TCG_scheme_report_20261016.md)　トレカ物販スキーム調査レポート（2026-10-16・せどりん）
+- [research/x_posts2/roadmap_rh1_ebay.md](research/x_posts2/roadmap_rh1_ebay.md)　メルカリ → eBay 高額中古ロードマップ（例：SONY MZ-RH1）
+- [research/x_posts4/RESULT_20261202.md](research/x_posts4/RESULT_20261202.md)　「Z5fd系」オールドデジカメ 日本→eBay 候補（2026-12-02 15:10〜15:21 JST）
+- [research/x_profit_image/data/hyakkin_20261208.md](research/x_profit_image/data/hyakkin_20261208.md)　100均→メルカリ（2026-12-08 09:10ごろ メルカリ売り切れ）
+- [research/yt_margin/agent_notes.md](research/yt_margin/agent_notes.md)　g5（18本: 12有効・6除外）
+- [research/yt_margin/ebay_sold_vs_yahoo_junk_20261127.md](research/yt_margin/ebay_sold_vs_yahoo_junk_20261127.md)　eBay「実際に売れた値段」× ヤフオク「ジャンク落札額」（2026-11-27 03:20 JST 取得）
+- [research/yt_margin/EXTRACT_PROMPT.md](research/yt_margin/EXTRACT_PROMPT.md)　
+- [research/yt_margin/FINAL_REPORT_20261127.md](research/yt_margin/FINAL_REPORT_20261127.md)　最短・最速で一番利益が出やすいノウハウ（最終まとめ）
+- [research/yt_margin/junk_calc_20261127.md](research/yt_margin/junk_calc_20261127.md)　ヤフオク ジャンク落札額 × eBay 試算（2026-11-27 02:45 JST）
+- [research/yt_margin/web_margin_20261127.md](research/yt_margin/web_margin_20261127.md)　Web調査: 利益率が高い組み合わせ（2026-11-27 01:45 JST, WebSearch/WebFetchのみ）
+- [research/yt_schemes/schemes_100.md](research/yt_schemes/schemes_100.md)　YouTube 140本から集めた物販スキーム一覧（スキーム100本）

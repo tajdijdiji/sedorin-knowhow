@@ -1,0 +1,46 @@
+# note 無料記事（2026-12-14取得）
+- https://note.com/amoboroboro/n/ne66a12ee9041 あもちゃん 2026-11-17 全文無料。業者オークション（スターバイヤーズ・オークネット・エコリング・ものばんく）→メルカリ/ヤフオク 196点 利益率18.3% 赤字36点。小売142点29%、業者卸54点ほぼ0%。ダウン99点 利益率26% 1点利益中央値約12,000 売れるまで中央値57日(冬物69日)。カナダグース・タトラス・TNF・モンクレール
+- https://note.com/osawa_note0415/n/n1b97c31b5d68 おーさわ 2025-10-15 無料部分 iPhone8 ハードオフ6,600→ヤフオク10,000 利益2,220 1日で売れた（残り有料3,980円）
+- https://note.com/tentenbaibai/n/nc5ea3d5fbbd2 どんちゃんくん 2020-07-26 ジャンクプリンター 約100台 平均仕入<800 売価3,000〜15,000(平均<6,000) 利益45〜50万（どんぶり） 修繕率95→80% 返品5%。基準 仕入<1,000 売>4,000 月3個以上売れ。避ける理由:エラー/電源入らず/給紙不可。狙う:印字不良/動作未確認
+- https://note.com/stellah/n/nf8a5cd86ed36 ひろ 2020-07-02 全文無料 絵本せどり ブックオフ→Amazon/メルカリ 『ママのおはなし』108→6,500 利益5,200(Amazon) 『こねずみちょろちょろ』300→3,000 利益2,000 『オキクルミのぼうけん』300→1,800 利益1,100 外国人作家絵本 88→1,580 利益1,100
+- https://note.com/humble_rabbit754/n/n6be2c4af32cc 現役学生セドラー 2026-10-28 全文無料 古着/ブランド→メルカリ 安全靴 2,300→8,100 / スーツセット 7,000→16,800 / マイケルコース ダウン 4,000→12,000 / ショルダーバッグ 700→5,000 (手数料送料前差額) 仕入れ先記載なし
+- https://note.com/oneopelog/n/n6ca223e4ec42 Kei 50代専業 2026年1-3月 中古店舗→Amazon FBA 月売上157-167万 利益63-68万 利益率40-43% 月278-296個 週3回 1日20個 目標利益率50% 1か月で売れる物 30%切る物は買わない 2週間ごと価格見直し 在庫300
+- https://note.com/dear_yucca3529/n/n5637d36cf997 Jo_Factory 2025-09-20 3か月目 売上267,389 利益43,521 16.3% ネット仕入へ移行で率低下。マキタ丸ノコ 22,000→42,300 利益15,020。赤字: シンワ レーザー墨出し, ミノルタ, Nikon D5500（動作未確認・付属品に釣られ）
+- https://note.com/tasty_kiwi4390/n/nfe941802a08d SARA 2025-08-17 ドンキ(北海道) ワゴン→Amazon FBA ペットフード438→2,200 利益885(数字に不整合あり) 宣伝(LINE誘導)
+- https://note.com/guitar_sedori/n/nd6706b741d35 Yusaku 2025-01-15 首都圏リサイクル店 約250店×約10回 4年利益1,240万（2021:200万 2022:300万 2023:340万 2024:400万） 1訪問あたり約4,960円 詳細有料500円
+- https://note.com/sada_golfsedori/n/nea2e270e302c さだ 2025-09-03 リサイクル店→メルカリ/ヤフオク クラブセット1,980→約6,000 / アイアンセット14,000→約34,000 1週間 相場1-1.5万
+- https://library.libecity.com/articles/01JYEFZDTH5PBJ3Z4C0PE2AQJK 埼玉ゆうぞう 2025-06-24 新品Amazonせどりで負債400万→中古店舗 初月112個 利益約18万 月平均27万 BD 100→2,500 利益1,400
+- https://note.com/lotta_money/n/nadfe9109e717 しょみ 2023-10-19 ベビー用品せどり（数字は画像）
+- libecity 01M315NE1Q4RSC40WTRSDNQJQS Wwtj4sck 2026-10-09 修理しないジャンク(ハードオフ) ケルヒャー550→8,500 オーブンレンジ990→13,500 最高仕入4,840
+- libecity 01M2370D98SC29H0WQ9SMKB4QR 6C1z2Wal 2026-09-09 SONY NAS-M95HD「MD再生不可」ジャンク ブックオフ→ 純利益約1万 10日 同じ不具合の品の売れた実績を確認
+- libecity 01M1Y162A44G7AJS2SQCGJHDPC 2026-09-07 Kabuto KAMUI-3 M ヘルメット 5,300→純利益8,400 20日 / Supreme ストレージボックス ブックオフバザー 純利益8,000 15日
+- libecity 01K99ZQ5RQG0EEW04D3FR13MVN ぽっぷ 2025-11-05 アニメグッズ→駿河屋かんたん買取 3箱×2回 2万円 （出口として）
+- libecity 01M109QGHENTTHM0W0GHQEJFVA 2026-08-27 中国輸入ベース+加工→minne/Creema 1,000→3,980 月100個超（商品名非公開）
+- https://library.libecity.com/articles/01M6K929GMEMS3949F8EMP618E くれよん 2026-11-04 ブランド財布まとめ仕入10回→約200回販売 仕入241,689 手取り(手数料送料後)548,117 利益306,428 平均約1,500/件
+- https://library.libecity.com/articles/01KQ43A3QV2WR9CTA0SB2873YX J1utDsLS 2026-04-29 ブックオフCD 初回特装版シングル3枚 693+792+792=2,277→まとめ4,400 純利1,418 9日
+- https://library.libecity.com/articles/01JQGYRK9MZ274VT6N4EDJNK1A さくたろ 2025-04-03 電脳 ヤフオク8割+中古家電サイト(じゃんばら/オフモール/eイヤホン)→メルカリ/Yahooフリマ イヤホン 9,000→12,000 月利3万 仕入上限式
+- https://library.libecity.com/articles/01M6ED5FFA3M74Y7X2ZT8EHMBY さく 2026-11-04 店舗+出張買取 10月 売上3,823,885 粗利2,066,180(54%) 246件
+- https://library.libecity.com/articles/01M1DH4FX9RPB36YXEJKKS0PBT いの 2026-09-09 本せどり8月 30品 売上144,450 原価60,295 利益52,950 36.7% 22店舗
+- https://library.libecity.com/articles/01KAB4116VYKEXBKRJPN3H6K94 だいあな 2026-04-09 古着卸まとめ adidasトレフォイルジャージ 2,500→9,500 粗利7,000
+- https://library.libecity.com/articles/01KWD77KWE3ZY0X7Q89N71639S フレンド 2026-07-02 サッカー日本代表ユニフォーム 2,000→4,000 利益1,140 / トレーナー600 売れず
+- https://library.libecity.com/articles/01K5BYHYQ0HX91TCR3DQ9J33ZM LrEATGgu 2025-09-18 ブックオフ本 13冊中10冊 粗利5,244 3か月
+- https://library.libecity.com/articles/01K2NQZEMMEZWZ9E8DP43M3KZ1 LEGO投資 200万（数字根拠なし・宣伝）
+- https://library.libecity.com/articles/01JKH60ZX11DJH34KC0BYHAHGS UFOキャッチャー景品→メルカリ 総額6万（内訳見えず、出費1万/2万で矛盾）
+- https://library.libecity.com/articles/01J8W33NZ8ZHM08VX9QGE5XNH0 大学教科書→メルカリ（数字なし）
+- https://note.com/tanaka_0526/n/n77224fe5f067 進撃のタナカ 2025-09-14 全文無料 セカスト ノーブランドコーナー/ショーケース→メルカリ クロエ パディントン 2,530→62,980 利益53,302 / 濱野トート 990→30,000 利益24,960 / メゾンミハラ スウェット 2,089→26,000 / CASIO電子ピアノ 7,590→34,680 利益18,372 / Finn Comfort 550→14,000 利益11,300
+- https://note.com/yuta_mame/n/nad956ef064c2 yuta 2026-04-03 ハードオフジャンク ランキング（主張のみ）PSP 500→1万 等
+- https://note.com/terugo06/n/n4c00c2148a41 せどりアニキ 2024-02 HARDOFF ジャンク8段階 ①〜④のみ, ジャンク流し, zoom MS-60B 限定黒 1日 / BenQ PD2700Q
+- https://note.com/temenori/n/n2ce3b4291120 2026-01-20 500円コーナー バーバリー トレンチ 500→15,000
+- https://note.com/pegasus_vintage/n/nedd989038e45 2021-12 古着 42点70,000 1か月 売上46,000 -24,000 → 40日で86,000 黒字。コロンビア 3,500→6,000 利益1,500
+- https://kyomu-cycle.hatenablog.com/entry/hurugi-01 / -02 2020 ヤフオク古着ベール 46kg 170着 9,500円 → 3.5か月 48点 売上46,349 利益15,633 半分ゴミ
+- https://note.com/furugi_import/n/nf9f590326102 韓国古着卸 2026-03-02 事例のみ（宣伝 LINE）
+- https://note.com/teruteruk/n/n4442391fe7f3 釣具 2025-03-24 見込み利益のみ（セールスレター）
+- https://note.com/yoshi9244/n/n23600380acc6 おさる 見込み: ブルータス石膏像 4,980→26,000見込 / リーフグリーン 892→3,199見込 （LINE誘導）
+- https://note.com/gay_bobcat8173/n/n942d0035cbf1 セトギワ 2025-07-14 ヤフオクCD105枚2,050円→eBay $0.99 想定73円/枚（未実績）ゴルフヘッドカバー15個 約1,000円
+- https://gendai.media/articles/-/109265 川崎さちえ 2023-04-30 ダイソー おもちゃの洗濯機 330円 品切れ時メルカリ1,000円以上出品
+- https://ameblo.jp/lemon-no-nichijo/entry-12868006828.html 2024-09? セカスト買取 Aprica ベビーカー 2,000円 / エルゴ Omni360 1,000円
+- https://retrogametenbai.hatenablog.com/ 2021 Amazon→eBay 価格表（大戦略エキスパートWW2 Amazon1,630 eBay約600 = 逆ざや例）
+- https://note.com/koukan__note/n/n81e68417680d 2024-12-19 中古ゲーム eBay 消費税還付/併売 PR
+- https://note.com/fairest/n/n2f451cea4a39 2025-04-24 eBay仕入れジャンル 宣伝
+- https://note.com/tt11mm/n/n12adc909fcef 2024-09-08 電脳3か月24万 数字矛盾 有料3万
+※ 2026-12-14 途中で WebSearch の上限（セッション共有200回）に達した。X・知恵袋・Brain無料部分は検索できず未調査。
